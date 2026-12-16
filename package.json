@@ -85,7 +85,7 @@
     "@types/mdast": "^4.0.4",
     "@types/pg": "^8.23.1",
     "@types/sanitize-html": "^2.16.2",
-    "vite": "^8.3.3",
+    "vite": "^8.3.7",
     "vitest": "^4.1.12"
   },
   "packageManager": "pnpm@12.16.1",
